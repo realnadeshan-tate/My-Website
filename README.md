@@ -1,6 +1,12 @@
+<<<<<<< HEAD
 # Portfoy — Next.js Portfolio
 
 Sophie Carter's portfolio, converted from HTML/CSS/JS to **Next.js 14 + Tailwind CSS + Framer Motion**.
+=======
+# My Website — Next.js Portfolio
+
+Venura Nadeshan's portfolio, converted from HTML/CSS/JS to **Next.js 14 + Tailwind CSS + Framer Motion**.
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
 
 ## Tech Stack
 

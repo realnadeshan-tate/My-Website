@@ -83,6 +83,49 @@ export const SKILLS = [
   "Creative Direction",
 ];
 
+<<<<<<< HEAD
+=======
+// ── Software tools — icon URLs from provided links ─────────────
+export const TOOLS = [
+  {
+    name: "Adobe Photoshop",
+    iconUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/512px-Adobe_Photoshop_CC_icon.svg.png",
+  },
+  {
+    name: "Adobe Illustrator",
+    iconUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Adobe_Illustrator_CC_icon.svg/512px-Adobe_Illustrator_CC_icon.svg.png",
+  },
+  {
+    name: "Adobe Premiere Pro",
+    iconUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Adobe_Premiere_Pro_CC_icon.svg/512px-Adobe_Premiere_Pro_CC_icon.svg.png",
+  },
+  {
+    name: "Adobe After Effects",
+    iconUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Adobe_After_Effects_CC_icon.svg/512px-Adobe_After_Effects_CC_icon.svg.png",
+  },
+  {
+    name: "Autodesk Maya",
+    iconUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Autodesk_Maya_2023_logo.svg/512px-Autodesk_Maya_2023_logo.svg.png",
+  },
+  {
+    name: "ZBrush",
+    iconUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/ZBrush_Logo_-_Large.png/512px-ZBrush_Logo_-_Large.png",
+    isCustom: true,
+  },
+  {
+    name: "Blender",
+    iconUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Blender_logo_no_text.svg/512px-Blender_logo_no_text.svg.png",
+  },
+  {
+    name: "Unreal Engine",
+    iconUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/UE_Logo_Black_Centered.svg/512px-UE_Logo_Black_Centered.svg.png",
+  },
+  {
+    name: "CapCut",
+    iconUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/CapCut_Logo.svg/512px-CapCut_Logo.svg.png",
+  },
+];
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
 
 export const EXPERIENCE = [
   { role: "Graphic Designer", company: "Full-Time", year: "2024 – 2026" },

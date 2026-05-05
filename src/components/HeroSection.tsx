@@ -1,6 +1,10 @@
 "use client";
 
 import Image from "next/image";
+<<<<<<< HEAD
+=======
+import Link from "next/link";
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
 import { motion } from "framer-motion";
 import { SITE, MARQUEE_SKILLS } from "@/lib/data";
 import { staggerContainer, staggerItem } from "@/lib/animations";
@@ -18,11 +22,19 @@ export default function HeroSection() {
           animate="visible"
           className="flex flex-col items-center gap-6"
         >
+<<<<<<< HEAD
           {/* Line 1: profile icon + name */}
+=======
+          {/* Line 1: small icon + "I'm Venura" */}
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
           <motion.div
             variants={staggerItem}
             className="flex items-center justify-center gap-4 flex-wrap"
           >
+<<<<<<< HEAD
+=======
+            {/* Profile icon */}
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
             <div
               className="w-[72px] h-[72px] md:w-[88px] md:h-[88px] rounded-[20px] overflow-hidden flex-shrink-0"
               style={{ boxShadow: "0 8px 28px rgba(0,0,0,0.16), 0 2px 8px rgba(0,0,0,0.10)" }}
@@ -36,6 +48,10 @@ export default function HeroSection() {
                 priority
               />
             </div>
+<<<<<<< HEAD
+=======
+
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
             <h1
               className="font-serif font-normal leading-none text-[#111827]"
               style={{ fontSize: "clamp(52px, 9vw, 110px)" }}
@@ -44,7 +60,11 @@ export default function HeroSection() {
             </h1>
           </motion.div>
 
+<<<<<<< HEAD
           {/* Line 2: title + floating icons */}
+=======
+          {/* Line 2: "Remote Designer" + two floating icons */}
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
           <motion.div
             variants={staggerItem}
             className="flex items-center justify-center gap-4 flex-wrap"
@@ -56,6 +76,10 @@ export default function HeroSection() {
               Creative Designer
             </h1>
 
+<<<<<<< HEAD
+=======
+            {/* Clouds icon */}
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
             <div
               className="w-[72px] h-[72px] md:w-[92px] md:h-[92px] rounded-[20px] overflow-hidden flex-shrink-0"
               style={{ boxShadow: "0 8px 28px rgba(0,0,0,0.16), 0 2px 8px rgba(0,0,0,0.10)" }}
@@ -70,6 +94,10 @@ export default function HeroSection() {
               />
             </div>
 
+<<<<<<< HEAD
+=======
+            {/* Landscape icon */}
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
             <div
               className="w-[72px] h-[72px] md:w-[92px] md:h-[92px] rounded-[20px] overflow-hidden flex-shrink-0"
               style={{ boxShadow: "0 8px 28px rgba(0,0,0,0.16), 0 2px 8px rgba(0,0,0,0.10)" }}
@@ -94,25 +122,42 @@ export default function HeroSection() {
             visuals built to capture attention and drive real results.
           </motion.p>
 
+<<<<<<< HEAD
           {/* Buttons — plain <a> tags for full page reload */}
+=======
+          {/* Buttons */}
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
           <motion.div
             variants={staggerItem}
             className="flex items-center gap-3 flex-wrap justify-center mt-2"
           >
+<<<<<<< HEAD
             <a
+=======
+            <Link
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
               href="/contact"
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-[14px] text-[15px] font-medium bg-[#1e2d5a] text-white transition-all duration-200 hover:bg-[#2d4080] hover:-translate-y-px"
               style={{ boxShadow: "0 4px 16px rgba(30,45,90,0.30)" }}
             >
               ↗ Get In Touch
+<<<<<<< HEAD
             </a>
             <a
+=======
+            </Link>
+            <Link
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
               href="/projects"
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-[14px] text-[15px] font-medium bg-white text-[#111827] border border-black/[0.08] transition-all duration-200 hover:bg-gray-50 hover:-translate-y-px"
               style={{ boxShadow: "0 2px 8px rgba(0,0,0,0.08)" }}
             >
               → See Projects
+<<<<<<< HEAD
             </a>
+=======
+            </Link>
+>>>>>>> bb6907feb3dd836912712d8696c9abb41d8d5a92
           </motion.div>
         </motion.div>
       </div>
