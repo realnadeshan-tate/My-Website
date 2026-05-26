@@ -10,7 +10,6 @@ export default function HeroSection() {
 
   return (
     <section id="hero" className="pt-[68px]">
-      {/* Hero body */}
       <div className="max-w-[1100px] mx-auto px-6 pt-20 pb-10 md:pt-28 md:pb-14 text-center">
         <motion.div
           variants={staggerContainer}
@@ -55,7 +54,6 @@ export default function HeroSection() {
             >
               Creative Designer
             </h1>
-
             <div
               className="w-[72px] h-[72px] md:w-[92px] md:h-[92px] rounded-[20px] overflow-hidden flex-shrink-0"
               style={{ boxShadow: "0 8px 28px rgba(0,0,0,0.16), 0 2px 8px rgba(0,0,0,0.10)" }}
@@ -69,7 +67,6 @@ export default function HeroSection() {
                 priority
               />
             </div>
-
             <div
               className="w-[72px] h-[72px] md:w-[92px] md:h-[92px] rounded-[20px] overflow-hidden flex-shrink-0"
               style={{ boxShadow: "0 8px 28px rgba(0,0,0,0.16), 0 2px 8px rgba(0,0,0,0.10)" }}
@@ -94,7 +91,7 @@ export default function HeroSection() {
             visuals built to capture attention and drive real results.
           </motion.p>
 
-          {/* Buttons — plain <a> tags for full page reload */}
+          {/* Buttons — plain anchor tags for full page reload */}
           <motion.div
             variants={staggerItem}
             className="flex items-center gap-3 flex-wrap justify-center mt-2"

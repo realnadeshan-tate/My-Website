@@ -7,8 +7,8 @@ import FadeUp from "@/components/FadeUp";
 import { PROJECTS } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Projects — Sophie Carter",
-  description: "Selected work by Sophie Carter — UI/UX designer and Framer developer.",
+  title: "Projects — Venura Nadeshan",
+  description: "Selected work by Venura Nadeshan — Graphic Designer, 3D Product Visualizer and Video Editor.",
 };
 
 export default function ProjectsPage() {

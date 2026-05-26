@@ -83,7 +83,6 @@ export const SKILLS = [
   "Creative Direction",
 ];
 
-
 export const EXPERIENCE = [
   { role: "Graphic Designer", company: "Full-Time", year: "2024 – 2026" },
   { role: "3D Product Visualizer", company: "Freelance", year: "2025 – 2026" },

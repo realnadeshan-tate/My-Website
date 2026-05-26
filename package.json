@@ -1,6 +1,6 @@
 {
-  "name": "portfoy-next",
-  "version": "0.1.0",
+  "name": "nadeshan-studio",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -9,15 +9,15 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "15.3.1",
-    "react": "^19",
-    "react-dom": "^19",
+    "next": "14.2.29",
+    "react": "^18",
+    "react-dom": "^18",
     "framer-motion": "^11.3.19"
   },
   "devDependencies": {
     "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
     "autoprefixer": "^10.4.19",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",

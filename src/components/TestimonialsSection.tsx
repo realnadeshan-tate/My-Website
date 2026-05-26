@@ -85,7 +85,7 @@ export default function TestimonialsSection() {
                 <h3 className="font-medium text-[16px] text-[#111827]">
                   Trusted by <span className="text-[#1e2d5a]"><Counter target={1000} />+</span> innovators worldwide
                 </h3>
-                <p className="text-[13px] text-[#6b7280] mt-0.5">Join hundreds of satisfied clients who trust Venura's expertise.</p>
+                <p className="text-[13px] text-[#6b7280] mt-0.5">Join hundreds of satisfied clients who trust Venura Nadeshan.</p>
               </div>
             </div>
             <a href="/contact"
